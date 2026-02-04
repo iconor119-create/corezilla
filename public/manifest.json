@@ -1,0 +1,16 @@
+{
+  "name": "Corezilla",
+  "short_name": "Corezilla",
+  "description": "Shopify Apps That Just Work",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
